@@ -12,6 +12,7 @@ The analysis uses the `all-states-history.csv` dataset provided by the **COVID T
 
 ### 1. Automated Initial Profiling
 
+To visualised the full output I recommend open it in Google Collab: https://colab.research.google.com/drive/1n1Gg3Gd-LJeaI6IYO8M-Oi5WNrSL_qlH?usp=sharing . Because the file size exceeds the maximum of 100 Mb of Githb, the notebook on Github doesn´t include the full ouput.
 The project began with a macro-level assessment using the **`ydata-profiling`** package (whcih is now called fg-data-profiling). This provided an automated, comprehensive HTML report detailing variable distributions, high-missingness alerts (e.g., specific antigen testing metrics), and initial correlation warnings, which guided the subsequent manual data pruning strategy.
 
 ### 2. Data Cleaning & Imputation Strategy
